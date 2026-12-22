@@ -1,5 +1,5 @@
-// Recession Monitor service worker. Version: 45c6110950
-const CACHE = 'grm-45c6110950';
+// Recession Monitor service worker. Version: 20f3024759
+const CACHE = 'grm-20f3024759';
 const SHELL = ['./', 'index.html', 'vendor/d3.min.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'meta.json', 'data/countries.json', 'data/links.json', 'data/alerts.json', 'data/markets.json', 'data/indicators.json'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
